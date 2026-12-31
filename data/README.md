@@ -1,0 +1,3 @@
+# Data acquisition and rights
+
+Source: Winter, Jonathan (2025), Mendeley Data v1, https://doi.org/10.17632/y7yhxyf89c.1. The source landing page lists CC BY 4.0 (checked 29 December 2026). Attribution is required; privacy and third-party rights are separate. No original CSV, experiment code, question text, participant identifiers or source screenshots are distributed in this compendium. Download directly from the source and keep local. Do not upload the raw archive to GitHub. Four records marked CONSENT_REVOKED are excluded from substantive analysis. Source file SHA-256: `9ec35294fb96f6ae7ea1f6cb0fe3b16db5d767b0d4d70996a1ece57cec5a60af`. If a new download differs, review before running; do not bypass the check blindly.
