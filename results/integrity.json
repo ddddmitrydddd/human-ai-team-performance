@@ -1,0 +1,32 @@
+{
+  "study1_shape": [
+    1988,
+    198
+  ],
+  "study2_shape": [
+    1988,
+    198
+  ],
+  "matching_ids": 1988,
+  "different_columns": [
+    "participant.time_started_utc",
+    "participant.seed"
+  ],
+  "score_checks": 1988,
+  "sessions": 1,
+  "age_summary_valid_18_100": {
+    "count": 1960.0,
+    "mean": 39.938265306122446,
+    "std": 13.40433234541582,
+    "min": 18.0,
+    "25%": 30.0,
+    "50%": 37.0,
+    "75%": 49.0,
+    "max": 80.0
+  },
+  "excluded_consent_marker": 4,
+  "sex_counts": {
+    "Female": 993,
+    "Male": 991
+  }
+}

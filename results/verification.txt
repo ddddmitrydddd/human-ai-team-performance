@@ -1,0 +1,3 @@
+Final pipeline executed from /tmp using Python 3.13.5 and explicit source archive path.
+PASS: input hash, score reconstruction, outcome reconstruction, study ID comparison; aggregate results written.
+Existing installed dependencies used; no fresh installation or independent human review. Final sample excludes four consent-revoked records.
